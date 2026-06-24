@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Attendance</title>
+
+<link rel="stylesheet"
+href="sidebar.css">
+
+</head>
+
+<body>
+
+<script type="module" src="auth-check.js"></script>
+
+<div class="container">
+
+    <aside class="sidebar">
+
+        <h2>Festival Admin</h2>
+
+        <a href="dashboard.html">🏠 Dashboard</a>
+        <a href="visitors.html">👥 Visitors</a>
+        <a href="countries.html">🌎 Countries</a>
+        <a href="departments.html">🇨🇴 Departments</a>
+        <a href="states.html">🗺 States</a>
+        <a href="categories.html">📊 Categories</a>
+        <a href="attendance.html" class="active">✅ Attendance</a>
+        <a href="trends.html">📈 Trends</a>
+        <a href="export.html">📥 Export</a>
+
+        <button id="logoutBtn">
+            🚪 Logout
+        </button>
+
+    </aside>
+
+    <main class="content">
+
+        <h1>Attendance Management</h1>
+
+        <div class="dashboard">
+
+            <div class="card">
+                <h3>Checked In Visitors</h3>
+                <h2 id="checkedInVisitors">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Not Checked In</h3>
+                <h2 id="notCheckedInVisitors">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Attendance Rate</h3>
+                <h2 id="attendanceRate">0%</h2>
+            </div>
+
+        </div>
+
+        <section class="table-section">
+
+            <h2>Check-In History</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Visitor ID</th>
+                        <th>Country</th>
+                        <th>Category</th>
+                        <th>Check-In Time</th>
+                    </tr>
+                </thead>
+
+                <tbody id="attendanceTableBody">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script type="module" src="script.js"></script>
+<script type="module" src="logout.js"></script>
+
+</body>
+</html>
